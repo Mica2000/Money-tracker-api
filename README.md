@@ -19,23 +19,23 @@ This backend allows:
 ## Example API Walkthrough
 1. Create User - POST /api/users
 
-![Create User](../money-tracker/resources/screenshots/create-user.png.png)
+![Create User](resources/screenshots/create-user.png.png)
 
 2. Create Wallet - POST /api/wallets
 
-![Create Wallet](../money-tracker/resources/screenshots/Create-wallet.png.png)
+![Create Wallet](resources/screenshots/Create-wallet.png.png)
 
 3. Add Income - POST /api/transactions
 
-![Add Income](../money-tracker/resources/screenshots/add-income.png.png)
+![Add Income](resources/screenshots/add-income.png.png)
 
 4. Add Expense - POST /api/transactions
 
-![Add Expense](../money-tracker/resources/screenshots/add-expense.png.png)
+![Add Expense](resources/screenshots/add-expense.png.png)
 
 5. View User Profile & Balances - /api/users/2
 
-![View User Profile](../money-tracker/resources/screenshots/get-user-profile.png.png)
+![View User Profile](resources/screenshots/get-user-profile.png.png)
 
 
 ## Available API Endpoints
